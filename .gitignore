@@ -1,0 +1,16 @@
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl.bak
+terraform.tfvars
+*.pem
+*.pfx
+*.key
+secrets/
+credentials/
+data/
+__pycache__/
+.venv/
+*.log
+validation/evidence/raw/
